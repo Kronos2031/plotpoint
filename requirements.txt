@@ -1,0 +1,6 @@
+# Runtime dependencies for Streamlit Community Cloud (exact versions tested in M1).
+streamlit==1.68.0
+streamlit-image-coordinates==0.4.1
+pillow==13.0.0
+numpy==2.5.5
+pandas==3.1.2
